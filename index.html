@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SharePlate — Good Food. Shared Future. (Interactive Demo)</title>
+  <meta name="description" content="SharePlate interactive frontend demonstration platform connecting food donors, NGOs, charities, and volunteers to redistribute surplus food." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <!-- Main Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand-logo" data-nav="home" aria-label="SharePlate Home">
+        <span class="brand-mark" id="brand-logo-mark"></span>
+        <span class="brand-text">
+          <span class="brand-name">SharePlate</span>
+          <span class="brand-tagline">Good Food. Shared Future.</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Primary navigation">
+        <a href="#home" class="nav-link" data-nav="home">Home</a>
+        <a href="#home-how-it-works" class="nav-link" data-scroll="how-it-works">How It Works</a>
+        <a href="#home-featured" class="nav-link" data-scroll="featured-donations">Live Demo Feed</a>
+        <a href="#home-faq" class="nav-link" data-scroll="faq-section">FAQ</a>
+        <a href="#login" class="nav-link" data-nav="login">Demo Login</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="demo-reset-btn" class="icon-btn" type="button" aria-label="Reset demo data" title="Reset Demo Data">
+          <span class="icon-slot" data-icon="refresh"></span>
+        </button>
+        <button id="theme-toggle-btn" class="icon-btn" type="button" aria-label="Toggle light and dark theme" title="Toggle theme">
+          <span id="theme-icon-slot"></span>
+        </button>
+        <div id="auth-header-slot" class="auth-header-slot"></div>
+        <button id="mobile-menu-btn" class="icon-btn mobile-only" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span class="icon-slot" data-icon="menu"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-nav-drawer" class="mobile-nav-drawer" hidden>
+      <div class="container mobile-nav-inner">
+        <a href="#home" class="mobile-nav-link" data-nav="home">Home</a>
+        <a href="#home-how-it-works" class="mobile-nav-link" data-scroll="how-it-works">How It Works</a>
+        <a href="#home-featured" class="mobile-nav-link" data-scroll="featured-donations">Live Demo Feed</a>
+        <a href="#home-faq" class="mobile-nav-link" data-scroll="faq-section">FAQ</a>
+        <a href="#login" class="mobile-nav-link" data-nav="login">Demo Login &amp; Dashboards</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Application Root -->
+  <main id="app-root" class="app-root" tabindex="-1">
+    <div class="loading-screen">
+      <div class="spinner" aria-hidden="true"></div>
+      <p>Loading SharePlate Demo...</p>
+    </div>
+  </main>
+
+  <!-- Modal Root -->
+  <div id="modal-root" class="modal-root" hidden aria-live="polite"></div>
+
+  <!-- Toast Notification Container -->
+  <div id="toast-container" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
